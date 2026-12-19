@@ -7,7 +7,7 @@ notificación con el resumen y sus recomendaciones.
 ## Cómo funciona
 
 ```
-Tarea programada de Claude (cada mañana)
+Tarea programada de Claude (todos los días, 10:00 hora de Madrid)
    │
    ├── lee  agente-financiero/INSTRUCCIONES.md   (este repo: método y formato)
    ├── lee  Google Sheet privada: Perfil + Cartera

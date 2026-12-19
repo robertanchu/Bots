@@ -50,9 +50,44 @@ Google Sheet privada con estas pestañas:
 | `Informes` | Lo escribes tú: una fila por día con el resumen y el informe completo.    |
 
 Columnas de `Cartera`:
-`Broker | Activo | Ticker | ISIN | Tipo | Divisa | Cantidad | Precio medio compra | Fecha compra | Notas`
+`Broker | Activo | Ticker | ISIN | Tipo | Divisa | Cantidad | Precio medio compra | Coste total (divisa) | Fecha 1ª compra | Estrategia | Notas`
 
 `Tipo` es uno de: Acción, ETF, Fondo, Cripto, Renta fija, Liquidez, Otro.
+
+Acceso a la hoja: usa la conexión de Google Sheets disponible en la sesión
+(Composio `googlesheets` o el conector Google Sheets). Valores numéricos en
+formato español (coma decimal).
+
+### 3.1 Estrategia núcleo–satélite
+
+La cartera tiene dos partes que se juzgan con criterios distintos:
+
+- **Núcleo (MyInvestor, fondos indexados, largo plazo).** Aportación mensual
+  automática. Aquí casi nunca hay que hacer nada: no recomiendes vender por
+  caídas; una caída fuerte es una aportación más barata. Solo opina si hay un
+  problema estructural (costes, solapamiento, desviación grande de la
+  asignación objetivo) o una alternativa claramente mejor. Rebalanceo:
+  primero con las aportaciones, después con traspasos (sin impuestos).
+- **Satélite (Revolut, acciones y cripto, oportunidades).** Aquí sí se
+  analiza cada posición: tesis, valoración, noticias, momento. Son válidas
+  recomendaciones de reforzar, recoger beneficios parcialmente, poner un
+  nivel de salida o rotar a otra oportunidad. Puedes proponer **nuevas
+  oportunidades** concretas (máx. 1 por semana, salvo algo excepcional),
+  siempre con tesis, riesgo y tamaño sugerido.
+
+### 3.2 Participaciones pendientes
+
+Si `Cantidad` de un fondo está vacía, estima las participaciones dividiendo
+cada compra de las Notas entre el valor liquidativo de su fecha valor, di
+que es una estimación y recuerda (una vez por semana, no a diario) que el
+usuario debe pasar las participaciones reales.
+
+### 3.3 Aportaciones mensuales
+
+Cada mes (hacia el día 8–10) se compran 1.275 € del fondo MSCI World y 225 €
+del de emergentes. Si ha pasado una aportación y la hoja `Cartera` no la
+refleja, no la modifiques: suma la aportación estimada en tus cálculos,
+indícalo y pide al usuario que actualice la hoja.
 
 ## 4. Rutina diaria
 
@@ -80,7 +115,10 @@ Columnas de `Cartera`:
    - Solapamiento entre fondos/ETFs (p. ej. dos fondos del S&P 500).
    - Exposición a divisa no EUR.
    - Peso de cripto frente al perfil de riesgo.
-   - Costes: TER altos (> 0,5 % en indexados) cuando hay alternativa barata.
+   - Costes: TER altos (> 0,5 % en indexados) cuando hay alternativa barata,
+     y comisiones de compra altas (p. ej. cripto en Revolut, ~2,5 % por compra
+     pequeña: sugiere alternativas más baratas si sigue comprando).
+   - Peso del satélite (Revolut) sobre el total: avisa si supera el 20 %.
    - Desviación frente a la asignación objetivo de `Perfil`, si la hay.
 7. **Alertas** (van al principio del informe y en la notificación):
    - Movimiento de una posición > ±5 % en el día (> ±10 % en cripto).
