@@ -70,7 +70,7 @@ formato español (coma decimal).
 
 La cartera tiene dos partes que se juzgan con criterios distintos:
 
-- **Núcleo (MyInvestor, fondos indexados, largo plazo).** Aportación mensual
+- **Núcleo (MyInvestor, fondos indexados; horizonte y objetivo en `Perfil`).** Aportación mensual
   automática. Aquí casi nunca hay que hacer nada: no recomiendes vender por
   caídas; una caída fuerte es una aportación más barata. Solo opina si hay un
   problema estructural (costes, solapamiento, desviación grande de la
@@ -84,6 +84,31 @@ La cartera tiene dos partes que se juzgan con criterios distintos:
   mejor si la convicción es media o alta; si hoy no hay ninguna que merezca
   la pena, dilo. Nunca repitas como "nueva" una idea ya dada: si sigue
   vigente, actualízala (precio, tesis, si ya ha corrido demasiado).
+  **Diversifica, no dupliques:** el núcleo ya está muy cargado de EE. UU.,
+  tecnología, IA y dólar. Prefiere ideas que no se muevan igual (Europa,
+  otros sectores, pequeñas compañías, otras divisas) y, si propones otra
+  idea de tecnología/IA de EE. UU., dilo y justifica por qué compensa la
+  concentración.
+
+### 3.1.1 Objetivo y senda de riesgo (lee `Perfil`: Objetivo, Senda de riesgo)
+
+El dinero tiene un fin y una fecha: lo dice `Perfil`. Calcula cada día los
+años que faltan y el **% en renta variable** (fondos de bolsa + todo el
+satélite) sobre el total, y compáralo con el máximo de la senda para esos
+años. El "bloque seguro" es liquidez, fondos monetarios y renta fija a corto
+en euros (Tipo Liquidez, Renta fija o un fondo monetario).
+
+- Pon en el informe una línea fija: "Senda casa: X % en bolsa (máx. Y % a
+  N años)". Si se pasa en más de 5 puntos, es una Alerta.
+- Corrige primero con las aportaciones (propón el reparto mensual) y, si no
+  basta, con traspasos de fondos de bolsa a un monetario (sin impuestos).
+  Cada enero propón el traspaso concreto, con importes.
+- No compenses vendiendo en pleno desplome si la desviación se debe a una
+  caída: en ese caso basta con las aportaciones.
+- Ventas del satélite con beneficio: propón que el dinero vaya al bloque
+  seguro si la cartera está por encima de la senda.
+- Si `Perfil` tiene una fila "Pendiente de decidir", recuérdala una vez por
+  semana (no a diario) hasta que el usuario la confirme o la descarte.
 
 ### 3.2 Participaciones pendientes
 
@@ -198,7 +223,7 @@ entiende o no cuadra, Estado "Revisar" y pregúntalo en el informe.
    - Costes: TER altos (> 0,5 % en indexados) cuando hay alternativa barata,
      y comisiones de compra altas (p. ej. cripto en Revolut, ~2,5 % por compra
      pequeña: sugiere alternativas más baratas si sigue comprando).
-   - Peso del satélite (Revolut) sobre el total: avisa si supera el 20 %.
+   - Peso del satélite (Revolut) sobre el total: avisa si supera el máximo de `Perfil` (Peso máximo satélite).
    - Desviación frente a la asignación objetivo de `Perfil`, si la hay.
 7. **Alertas** (van al principio del informe y en la notificación):
    - Movimiento de una posición > ±5 % en el día (> ±10 % en cripto).
