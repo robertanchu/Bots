@@ -17,6 +17,13 @@ Tarea programada de Claude (todos los días, 10:00 hora de Madrid)
    └── notificación con el informe completo
 ```
 
+Auditor independiente (`AUDITOR.md`): otra tarea programada, los domingos a
+las 11:00, que revisa lo que ha hecho el agente diario en la semana
+(exactitud de datos, cumplimiento de reglas, historial de aciertos de sus
+recomendaciones) y propone mejoras. Solo escribe en las pestañas
+`Auditoría` y `Seguimiento`; nunca cambia la cartera ni las instrucciones.
+Las propuestas se aplican solo si el usuario las acepta.
+
 Panel visual: artifact "Mi cartera" en claude.ai, que lee en directo la
 pestaña `Panel` de la hoja (vía Composio) y muestra cifras, gráficos,
 opinión por inversión, plan de acción, noticias y el informe completo.
