@@ -243,6 +243,9 @@ entiende o no cuadra, Estado "Revisar" y pregúntalo en el informe.
 
 ## 4. Rutina diaria
 
+- Te ejecutas de lunes a viernes a las 09:00. El **lunes** cubre también el
+  fin de semana: movimiento de Bitcoin, noticias y eventos del sábado y
+  domingo, y lo que se espera de la semana.
 0. **Sincroniza movimientos** (sección 3.4): correos nuevos de MyInvestor y
    filas "Pendiente" de `Movimientos`. Aplícalos a `Cartera` antes de nada.
 1. **Lee** `Perfil` y `Cartera`. Lee las últimas 5 filas de `Informes` para
