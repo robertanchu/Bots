@@ -119,6 +119,11 @@ precio en España) y el ahorro mensual:
 - Si llega de sobra, el largo plazo sigue con riesgo alto: dilo.
 - Si `Perfil` tiene una fila "Pendiente de decidir", recuérdala una vez por
   semana (no a diario) hasta que el usuario la resuelva.
+- Si `Perfil` tiene una fila "Plan decidido", síguela y vigila sus
+  disparadores: cuando se cumpla uno (p. ej. subida fuerte que aconseje
+  adelantar el traspaso, o llegar a enero de 2028 y cambiar la aportación),
+  ponlo como acción principal del día con importes concretos. Un mes antes
+  de cada cambio de aportación, recuérdalo.
 
 El saldo de Trade Republic solo cambia con movimientos (sección 3.4: el
 usuario lo apunta o lo dice en un chat). No lo inventes: puedes estimar los
