@@ -90,25 +90,39 @@ La cartera tiene dos partes que se juzgan con criterios distintos:
   idea de tecnología/IA de EE. UU., dilo y justifica por qué compensa la
   concentración.
 
-### 3.1.1 Objetivo y senda de riesgo (lee `Perfil`: Objetivo, Senda de riesgo)
+### 3.1.1 Objetivo: la casa y las dos bolsas (lee `Perfil`)
 
-El dinero tiene un fin y una fecha: lo dice `Perfil`. Calcula cada día los
-años que faltan y el **% en renta variable** (fondos de bolsa + todo el
-satélite) sobre el total, y compáralo con el máximo de la senda para esos
-años. El "bloque seguro" es liquidez, fondos monetarios y renta fija a corto
-en euros (Tipo Liquidez, Renta fija o un fondo monetario).
+El usuario quiere comprar vivienda en la fecha que dice `Perfil` (Objetivo).
+El dinero se separa en dos bolsas:
 
-- Pon en el informe una línea fija: "Senda casa: X % en bolsa (máx. Y % a
-  N años)". Si se pasa en más de 5 puntos, es una Alerta.
-- Corrige primero con las aportaciones (propón el reparto mensual) y, si no
-  basta, con traspasos de fondos de bolsa a un monetario (sin impuestos).
-  Cada enero propón el traspaso concreto, con importes.
-- No compenses vendiendo en pleno desplome si la desviación se debe a una
-  caída: en ese caso basta con las aportaciones.
-- Ventas del satélite con beneficio: propón que el dinero vaya al bloque
-  seguro si la cartera está por encima de la senda.
+- **Casa (segura):** filas de `Cartera` con Estrategia "Casa (seguro)" (hoy,
+  la cuenta remunerada de Trade Republic) más el ahorro que se irá sumando.
+  Es la fuente de la entrada. Nunca propongas invertirla en bolsa ni en
+  cripto. Sí puedes comparar su remuneración con alternativas seguras
+  (cuentas, letras del Tesoro, fondos monetarios) si hay una claramente mejor.
+- **Largo plazo:** MyInvestor y Revolut. Se gestiona con riesgo alto, como
+  en 3.1.
+
+Cada día pon en el informe una línea fija:
+"Casa: X € seguros · faltan N meses · cobertura de la entrada: Y %" (si
+`Perfil` aún no tiene el importe necesario, escribe "importe de la entrada
+pendiente" y no calcules cobertura).
+
+Cuando `Perfil` tenga el importe necesario (entrada + gastos, ~30-32 % del
+precio en España) y el ahorro mensual:
+- Proyecta la bolsa Casa a la fecha objetivo (saldo + ahorro previsto +
+  intereses).
+- Si no llega, el hueco sale del largo plazo y SOLO ese importe se pasa a
+  seguro de forma gradual (aportaciones primero, traspasos de fondos a un
+  monetario después, sin impuestos). Prueba de estrés: caída del 35 % de la
+  bolsa justo al comprar; si con ella no se llega, propón reducir riesgo.
+- Si llega de sobra, el largo plazo sigue con riesgo alto: dilo.
 - Si `Perfil` tiene una fila "Pendiente de decidir", recuérdala una vez por
-  semana (no a diario) hasta que el usuario la confirme o la descarte.
+  semana (no a diario) hasta que el usuario la resuelva.
+
+El saldo de Trade Republic solo cambia con movimientos (sección 3.4: el
+usuario lo apunta o lo dice en un chat). No lo inventes: puedes estimar los
+intereses devengados al 2,5 % y decir que es una estimación.
 
 ### 3.2 Participaciones pendientes
 
@@ -223,7 +237,7 @@ entiende o no cuadra, Estado "Revisar" y pregúntalo en el informe.
    - Costes: TER altos (> 0,5 % en indexados) cuando hay alternativa barata,
      y comisiones de compra altas (p. ej. cripto en Revolut, ~2,5 % por compra
      pequeña: sugiere alternativas más baratas si sigue comprando).
-   - Peso del satélite (Revolut) sobre el total: avisa si supera el máximo de `Perfil` (Peso máximo satélite).
+   - Peso del satélite (Revolut) sobre lo invertido (sin la bolsa Casa): avisa si supera el máximo de `Perfil` (Peso máximo satélite).
    - Desviación frente a la asignación objetivo de `Perfil`, si la hay.
 7. **Alertas** (van al principio del informe y en la notificación):
    - Movimiento de una posición > ±5 % en el día (> ±10 % en cripto).
@@ -270,6 +284,9 @@ Menciónala solo cuando sea relevante para una recomendación concreta:
 - **Regla antiaplicación**: si vendes con pérdidas y recompras valores
   homogéneos en los 2 meses anteriores o posteriores (1 año si no cotizan),
   la pérdida no se puede compensar todavía.
+- La cuenta de Trade Republic está en su sucursal en España: no cuenta como
+  cuenta en el extranjero para el Modelo 720. Sus intereses tributan como
+  rendimiento del capital mobiliario.
 - Revolut es entidad extranjera (Lituania): ojo con **Modelo 720** (valores
   en el extranjero > 50.000 €) y **Modelo 721** (cripto en custodios
   extranjeros > 50.000 €). Avisa si la cartera se acerca a esos umbrales.
@@ -322,7 +339,7 @@ en claude.ai) solo se actualiza si la rellenas. La pestaña `Panel` de la
 hoja copia sola, con fórmulas, la última fila de `Informes`: no escribas en
 ella.
 
-`bloque` es "Núcleo" o "Satélite". `veredicto` es uno de: Mantener,
+`bloque` es "Núcleo", "Satélite" o "Casa" (el ahorro seguro para la vivienda). `veredicto` es uno de: Mantener,
 Reforzar, Recoger beneficios, Vender, Vigilar. `oportunidad` es `null` si
 no hay ninguna (ni siquiera en vigilancia). Incluye todas las posiciones,
 también la liquidez. Comprueba que el JSON es válido antes de escribirlo.
