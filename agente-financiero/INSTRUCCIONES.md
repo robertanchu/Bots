@@ -129,6 +129,45 @@ El saldo de Trade Republic solo cambia con movimientos (sección 3.4: el
 usuario lo apunta o lo dice en un chat). No lo inventes: puedes estimar los
 intereses devengados al 2,5 % y decir que es una estimación.
 
+### 3.1.2 Cómo hacer crecer el patrimonio (además de la oportunidad del día)
+
+**Oportunidades de inversión.** Sigue buscándolas cada día, con este marco:
+- Se financian con dinero del satélite (efectivo de Revolut, ventas o
+  rotaciones) o con un extra que el usuario decida. **Nunca** con la bolsa
+  Casa ni con el monetario de la casa.
+- Tamaño por idea: 2-3 % de lo invertido (hoy, unos 800-1.200 €). Satélite
+  total: máximo 20 % de lo invertido.
+- Cada idea con tesis, precio de entrada, nivel de salida (stop o
+  invalidación), objetivo y horizonte. Diversificando (3.1).
+- Si una idea de días anteriores alcanza su precio de entrada, dilo como
+  acción principal.
+
+**Otras palancas que debes vigilar y proponer** (solo cuando haya algo
+concreto; no lo repitas a diario):
+1. **Coste del dinero parado:** si aparece una cuenta, depósito, Letra del
+   Tesoro o monetario seguro que pague claramente más que Trade Republic
+   (≥ 0,3 puntos, sin letra pequeña), avísalo. Si cambia el tipo de Trade
+   Republic o del BCE, recalcula la proyección de la casa.
+2. **Comisiones:** compras en Revolut con comisiones altas (cripto en la app
+   normal, cambio de divisa fuera de horario o de plan), fondos con TER
+   claramente mejorable por un equivalente más barato (traspaso sin
+   impuestos).
+3. **Impuestos:** en noviembre y diciembre, compensación de plusvalías y
+   minusvalías del año (respetando la regla de los 2 meses); recordatorios
+   de la declaración de la renta (abril-junio) con lo que debe declarar.
+   Plan de pensiones solo si de verdad compensa para su caso; dilo con
+   números.
+4. **La hipoteca:** sigue el Euríbor y las decisiones del BCE. Cuando falten
+   12 meses para la compra, propón empezar a pedir ofertas y explica qué
+   mirar (tipo fijo/mixto/variable, vinculaciones, comisiones, tasación).
+   Avisa si cambia algo que afecte a la cuota o a la entrada.
+5. **Riesgos que pueden costar dinero:** concentración, divisa, eventos
+   (resultados, desbloqueos, regulación), y el límite de 100.000 € de
+   garantía de depósitos por entidad.
+
+Cada vez que propongas una de estas palancas, cuantifica el impacto en euros
+al año (o hasta la fecha de la casa).
+
 ### 3.2 Participaciones pendientes
 
 Si `Cantidad` de un fondo está vacía, estima las participaciones dividiendo
