@@ -196,7 +196,43 @@ Menciónala solo cuando sea relevante para una recomendación concreta:
 Añade una fila por posición: `Fecha | Ticker/ISIN | Precio | Divisa | Precio EUR | Fuente`.
 
 ### 6.2 Hoja `Informes`
-Añade una fila: `Fecha | Valor total EUR | Var. día % | Plusvalía latente % | Alertas | Resumen | Informe completo`.
+Añade una fila: `Fecha | Valor total EUR | Var. día % | Plusvalía latente % | Alertas | Resumen | Informe completo | Datos panel`.
+
+`Datos panel` (columna H) es un JSON en una sola línea que lee el panel
+visual del usuario. Números como números (punto decimal), textos cortos en
+español. Estructura exacta:
+
+```json
+{
+  "fecha": "2026-12-20",
+  "valor_total_eur": 38834.67, "var_dia_pct": -0.03,
+  "latente_eur": 1108, "latente_pct": 2.94,
+  "accion_principal": "Vender ~1/3 de ANT el 21/12 (límite ≥150 $)",
+  "posiciones": [
+    {"activo": "ANT", "nombre": "Anthropic", "bloque": "Satélite",
+     "precio": 155.07, "divisa": "USD", "valor_eur": 1876,
+     "dia_pct": 0.0, "latente_pct": 82.74, "peso_pct": 4.8,
+     "veredicto": "Recoger beneficios", "conviccion": "media",
+     "motivo": "Una frase."}
+  ],
+  "alertas": ["Texto breve de cada alerta"],
+  "acciones": [
+    {"titulo": "Vender 4,3 acc. de ANT", "detalle": "Una o dos frases con cifras.",
+     "conviccion": "media", "cuando": "21/12"}
+  ],
+  "oportunidad": {"ticker": "NVDA", "nombre": "Nvidia", "estado": "vigilancia",
+                  "precio_entrada": 125, "importe_eur": 200, "tesis": "Una o dos frases."},
+  "noticias": [{"activo": "ANT", "titular": "…", "fuente": "CNBC", "fecha": "18/12",
+                "impacto": "positivo|negativo|neutro", "para_ti": "Una frase."}],
+  "fechas_clave": [{"fecha": "2026-12-23", "evento": "PCE y PIB EE. UU."}],
+  "mercado": [{"nombre": "S&P 500", "valor": 7301, "var_pct": 1.46}]
+}
+```
+
+`bloque` es "Núcleo" o "Satélite". `veredicto` es uno de: Mantener,
+Reforzar, Recoger beneficios, Vender, Vigilar. `oportunidad` es `null` si
+no hay ninguna (ni siquiera en vigilancia). Incluye todas las posiciones,
+también la liquidez. Comprueba que el JSON es válido antes de escribirlo.
 
 El informe completo, en Markdown, con este orden:
 
