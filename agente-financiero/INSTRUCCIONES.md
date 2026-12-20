@@ -344,7 +344,12 @@ en claude.ai) solo se actualiza si la rellenas. La pestaña `Panel` de la
 hoja copia sola, con fórmulas, la última fila de `Informes`: no escribas en
 ella.
 
-`bloque` es "Núcleo", "Satélite" o "Casa" (el ahorro seguro para la vivienda). `veredicto` es uno de: Mantener,
+`bloque` es "Núcleo", "Satélite" o "Casa" (el ahorro seguro para la vivienda).
+`valor_total_eur` (y la columna B de `Informes`) es el patrimonio total,
+**incluida la bolsa Casa**; `peso_pct` se calcula sobre ese total.
+`latente_eur` y `latente_pct` son solo de lo invertido (sin la bolsa Casa).
+Incluye siempre en `posiciones` una por cada fila de `Cartera` con
+Estrategia "Casa (seguro)" (activo "Ahorro casa", bloque "Casa"). `veredicto` es uno de: Mantener,
 Reforzar, Recoger beneficios, Vender, Vigilar. `oportunidad` es `null` si
 no hay ninguna (ni siquiera en vigilancia). Incluye todas las posiciones,
 también la liquidez. Comprueba que el JSON es válido antes de escribirlo.
