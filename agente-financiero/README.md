@@ -10,6 +10,7 @@ notificación con el resumen y sus recomendaciones.
 Tarea programada de Claude (todos los días, 10:00 hora de Madrid)
    │
    ├── lee  agente-financiero/INSTRUCCIONES.md   (este repo: método y formato)
+   ├── lee  correos de confirmación de MyInvestor → Movimientos → Cartera
    ├── lee  Google Sheet privada: Perfil + Cartera
    ├── busca precios, macro y noticias en la web
    ├── escribe en la Sheet: Precios + Informes (con el JSON del panel)
@@ -27,8 +28,12 @@ opinión por inversión, plan de acción, noticias y el informe completo.
 
 ## Mantenerlo al día
 
-- Cuando compres o vendas, actualiza la pestaña `Cartera` de la hoja (o pide
-  a Claude que lo haga pasándole el extracto del bróker).
+- **MyInvestor**: nada que hacer. Cada mañana el agente lee los correos de
+  confirmación de operación, los apunta en `Movimientos` y actualiza
+  `Cartera` (participaciones, coste y precio medio).
+- **Revolut** (no manda confirmaciones): escribe la operación en una fila de
+  `Movimientos` con Estado `Pendiente`, o díselo a Claude en un chat. El
+  agente la aplica en el siguiente informe.
 - Ajusta tu perfil (horizonte, riesgo, asignación objetivo) en `Perfil`: el
   agente lo usa para juzgar si la cartera está desequilibrada.
 - Para cambiar cómo analiza o el formato del informe, edita
