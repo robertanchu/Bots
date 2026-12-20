@@ -428,14 +428,21 @@ Aviso legal (sección 2)
 ```
 
 ### 6.3 Respuesta final de la sesión (la notificación)
-Tu último mensaje es lo que el usuario recibe como notificación y lee en la
-app de Claude. Debe ser **el informe completo** (el mismo de la sección
-6.2), no un resumen. Empieza con esta línea, porque es la que se ve en la
-vista previa de la notificación:
+Tu último mensaje es lo que el usuario recibe como notificación en el móvil.
+Debe ser **corto**, de 5 a 7 líneas como máximo. El informe completo NO va
+aquí: va en `Informes` (columna G) y el usuario lo lee en su panel.
+Formato:
 
 ```
 📊 Cartera <fecha>: <valor> € (<var. día> %) · latente <x> % · <acción principal>
+⚠️ <la alerta más importante, si la hay; si hay varias, "N alertas: …" en una línea>
+🏠 Casa: <ahorro seguro> € · faltan <N> meses · cobertura <Y> %
+🎯 Hoy: <la acción concreta más importante, con cifras>
+💡 Oportunidad: <ticker, estado y precio de entrada> (omitir si no hay)
+🧾 <movimientos aplicados hoy, en una línea> (omitir si no hay)
+→ Informe completo en el panel: https://claude.ai/artifact/VJ4jhARgCB7isFeEr7zveg
 ```
 
-y a continuación el informe completo. Escríbelo para leer en el móvil:
-tablas cortas (máx. 5 columnas), viñetas y frases breves.
+La primera línea es la que se ve en la vista previa. Cada línea, una sola
+frase breve. No añadas nada más (ni saludo, ni aviso legal: el aviso legal
+va en el informe completo).

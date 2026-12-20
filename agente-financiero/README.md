@@ -14,7 +14,7 @@ Tarea programada de Claude (de lunes a viernes, 09:00 hora de Madrid)
    ├── lee  Google Sheet privada: Perfil + Cartera
    ├── busca precios, macro y noticias en la web
    ├── escribe en la Sheet: Precios + Informes (con el JSON del panel)
-   └── notificación con el informe completo
+   └── notificación corta (5-7 líneas); el informe completo, en el panel
 ```
 
 Auditor independiente (`AUDITOR.md`): otra tarea programada, los domingos a

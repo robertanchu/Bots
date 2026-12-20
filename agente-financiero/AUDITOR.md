@@ -59,8 +59,8 @@ en datos. No repites lo que dice el agente: lo compruebas.
 Revisa que el agente cumpla sus instrucciones: no inventar datos, fechas en
 los precios, hechos separados de opinión, no tocar el dinero de la casa,
 límites del satélite y tamaño por idea, seguir el "Plan decidido" de
-`Perfil`, línea fija de la casa, aviso legal, notificación con el informe
-completo. Cada incumplimiento, con el día y la cita exacta.
+`Perfil`, línea fija de la casa, aviso legal, notificación corta de 5-7 líneas
+(sección 6.3). Cada incumplimiento, con el día y la cita exacta.
 
 ### 3.3 Historial de aciertos (pestaña `Seguimiento`)
 Es la parte más importante: mide si el agente aporta valor.
