@@ -229,6 +229,11 @@ español. Estructura exacta:
 }
 ```
 
+**Esta columna es obligatoria**: el panel visual del usuario ("Mi cartera",
+en claude.ai) solo se actualiza si la rellenas. La pestaña `Panel` de la
+hoja copia sola, con fórmulas, la última fila de `Informes`: no escribas en
+ella.
+
 `bloque` es "Núcleo" o "Satélite". `veredicto` es uno de: Mantener,
 Reforzar, Recoger beneficios, Vender, Vigilar. `oportunidad` es `null` si
 no hay ninguna (ni siquiera en vigilancia). Incluye todas las posiciones,

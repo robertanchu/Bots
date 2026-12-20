@@ -12,9 +12,13 @@ Tarea programada de Claude (todos los días, 10:00 hora de Madrid)
    ├── lee  agente-financiero/INSTRUCCIONES.md   (este repo: método y formato)
    ├── lee  Google Sheet privada: Perfil + Cartera
    ├── busca precios, macro y noticias en la web
-   ├── escribe en la Sheet: Precios + Informes
-   └── notificación push con el resumen y el consejo principal
+   ├── escribe en la Sheet: Precios + Informes (con el JSON del panel)
+   └── notificación con el informe completo
 ```
+
+Panel visual: artifact "Mi cartera" en claude.ai, que lee en directo la
+pestaña `Panel` de la hoja (vía Composio) y muestra cifras, gráficos,
+opinión por inversión, plan de acción, noticias y el informe completo.
 
 - **Sin servidores ni claves de API**: lo ejecuta una tarea programada de
   Claude Code en la nube.
