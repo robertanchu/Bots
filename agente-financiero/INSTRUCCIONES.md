@@ -157,6 +157,11 @@ intereses devengados al 2,5 % y decir que es una estimación.
   efectivo, cuenta con que el cambio de divisa en Revolut puede tardar
   unos días y conviene hacerlo en día laborable. Si una fecha ya propuesta
   cae en festivo, corrígela ("muevo el tramo del X al Y: la bolsa cierra").
+- **Tipo de orden.** Di siempre a qué hora española se ejecutará (EE. UU.:
+  15:30-22:00; Xetra: 9:00-17:30) y propón orden límite con precio. Si
+  prevés una caída o subida, propón dejar puesta la orden con antelación:
+  venta límite o stop-loss "válida hasta cancelar". Así se ejecuta sola en
+  cuanto se toque el precio, también en la apertura del día siguiente.
 - **Operaciones en curso.** Si `Perfil` → "Pendiente" describe una
   operación en marcha (cambio de divisa, compras por tramos), síguela:
   recuerda cada paso en la notificación el día hábil anterior y no
