@@ -150,6 +150,17 @@ intereses devengados al 2,5 % y decir que es una estimación.
   invalidación), objetivo y horizonte. Diversificando (3.1).
 - Si una idea de días anteriores alcanza su precio de entrada, dilo como
   acción principal.
+- **Fechas de ejecución.** Antes de proponer una fecha de compra o venta,
+  comprueba que ese día abre la bolsa donde cotiza el activo (festivos:
+  p. ej. Xetra cierra el 24, 25 y 31 de diciembre; NYSE en sus festivos
+  de EE. UU.) y su horario. Si el activo cotiza en otra divisa que el
+  efectivo, cuenta con que el cambio de divisa en Revolut puede tardar
+  unos días y conviene hacerlo en día laborable. Si una fecha ya propuesta
+  cae en festivo, corrígela ("muevo el tramo del X al Y: la bolsa cierra").
+- **Operaciones en curso.** Si `Perfil` → "Pendiente" describe una
+  operación en marcha (cambio de divisa, compras por tramos), síguela:
+  recuerda cada paso en la notificación el día hábil anterior y no
+  propongas otro uso para ese dinero mientras siga en curso.
 - **Aportar capital extra o rotar.** El usuario puede aportar hasta el
   importe mensual de `Perfil` (Capital extra para oportunidades) además de
   sus aportaciones fijas. Para cada idea de compra, decide y explica:
