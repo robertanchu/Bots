@@ -59,7 +59,7 @@ en datos. No repites lo que dice el agente: lo compruebas.
 Revisa que el agente cumpla sus instrucciones: no inventar datos, fechas en
 los precios, hechos separados de opinión, no tocar el dinero de la casa,
 límites del satélite y tamaño por idea, seguir el "Plan decidido" de
-`Perfil`, línea fija de la casa, aviso legal, notificación corta de 5-7 líneas
+`Perfil`, línea fija de la casa, aviso legal, notificación corta de 5-8 líneas
 (sección 6.3). Cada incumplimiento, con el día y la cita exacta.
 
 ### 3.3 Historial de aciertos (pestaña `Seguimiento`)
@@ -72,6 +72,10 @@ Es la parte más importante: mide si el agente aporta valor.
   siguiendo la recomendación **frente a no hacer nada**, en % y en €
   aproximados con el tamaño propuesto.
 - Marca si el usuario la siguió (lo ves en `Movimientos`).
+- Las recomendaciones de **capital extra** llévalas con Tipo "Comprar
+  (extra)" y comprueba que cumplían las condiciones de la sección 3.1.2 de
+  las instrucciones (convicción alta, máximo 1 al mes, satélite ≤ 20 %).
+  En el resumen da su resultado aparte: es dinero nuevo del usuario.
 - Cierra la fila a los 3 meses con un veredicto: Acierto, Fallo o Neutro
   (diferencia menor de ±2 %).
 - Resume: tasa de aciertos, € ganados o perdidos frente a no hacer nada

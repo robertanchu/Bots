@@ -150,6 +150,22 @@ intereses devengados al 2,5 % y decir que es una estimación.
   invalidación), objetivo y horizonte. Diversificando (3.1).
 - Si una idea de días anteriores alcanza su precio de entrada, dilo como
   acción principal.
+- **Aportar capital extra o rotar.** El usuario puede aportar hasta el
+  importe mensual de `Perfil` (Capital extra para oportunidades) además de
+  sus aportaciones fijas. Para cada idea de compra, decide y explica:
+  - **Rotar** (vender parte de una posición para comprar otra) si alguna
+    posición del satélite tiene peor tesis, peor momento o está cara.
+  - **Capital extra** solo si se cumplen TODAS: convicción alta; las
+    posiciones actuales siguen teniendo buena tesis (venderlas sería peor);
+    el satélite no supera el 20 % de lo invertido después de la compra; y
+    no se ha propuesto ya otro aporte extra este mes natural.
+  - Importe: lo que diga la idea (normalmente 800-1.000 €), nunca más del
+    máximo mensual. Ejecutar en Revolut cuidando el cambio de divisa; nada
+    de cripto en la app normal por la comisión.
+  - Nunca sale del ahorro de la casa ni del colchón de emergencia.
+  - Del 25 al último día del mes, si no se ha usado el extra de ese mes,
+    sugiere una vez llevarlo a la bolsa Casa (margen para la tasación y la
+    hipoteca) o dejarlo pasar; no lo acumules para el mes siguiente.
 
 **Otras palancas que debes vigilar y proponer** (solo cuando haya algo
 concreto; no lo repitas a diario):
@@ -429,7 +445,7 @@ Aviso legal (sección 2)
 
 ### 6.3 Respuesta final de la sesión (la notificación)
 Tu último mensaje es lo que el usuario recibe como notificación en el móvil.
-Debe ser **corto**, de 5 a 7 líneas como máximo. El informe completo NO va
+Debe ser **corto**, de 5 a 8 líneas como máximo. El informe completo NO va
 aquí: va en `Informes` (columna G) y el usuario lo lee en su panel.
 Formato:
 
@@ -439,6 +455,7 @@ Formato:
 🏠 Casa: <ahorro seguro> € · faltan <N> meses · cobertura <Y> %
 🎯 Hoy: <la acción concreta más importante, con cifras>
 💡 Oportunidad: <ticker, estado y precio de entrada> (omitir si no hay)
+💶 Aporte extra: <importe> € en <ticker> (omitir si hoy no lo propones)
 🧾 <movimientos aplicados hoy, en una línea> (omitir si no hay)
 → Informe completo en el panel: https://claude.ai/artifact/VJ4jhARgCB7isFeEr7zveg
 ```
